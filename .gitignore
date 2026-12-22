@@ -1,8 +1,4 @@
-/_1_FantasyWorld/obj/
-/_1_FantasyWorld/bin/
-/_2_Personenverwaltung/obj/
-/_2_Personenverwaltung/bin/
-/_3_Versicherungen-Klassen/obj/
-/_3_Versicherungen-Klassen/bin/
+**/bin/
+**/obj/
 /.idea/
 /.junie/
