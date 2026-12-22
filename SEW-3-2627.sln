@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "2_Personenverwaltung", "_2_
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "3_Versicherungen-Klassen", "_3_Versicherungen-Klassen\3_Versicherungen-Klassen.csproj", "{118D2224-E652-4A6A-8E49-04567F3340AC}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "4_Hotelmanagement", "_4_Hotelmanagement\4_Hotelmanagement.csproj", "{64A79E0C-C132-4CED-842F-5AB312C1CE16}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -55,6 +57,18 @@ Global
 		{118D2224-E652-4A6A-8E49-04567F3340AC}.Release|x64.Build.0 = Release|Any CPU
 		{118D2224-E652-4A6A-8E49-04567F3340AC}.Release|x86.ActiveCfg = Release|Any CPU
 		{118D2224-E652-4A6A-8E49-04567F3340AC}.Release|x86.Build.0 = Release|Any CPU
+		{64A79E0C-C132-4CED-842F-5AB312C1CE16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64A79E0C-C132-4CED-842F-5AB312C1CE16}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64A79E0C-C132-4CED-842F-5AB312C1CE16}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{64A79E0C-C132-4CED-842F-5AB312C1CE16}.Debug|x64.Build.0 = Debug|Any CPU
+		{64A79E0C-C132-4CED-842F-5AB312C1CE16}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{64A79E0C-C132-4CED-842F-5AB312C1CE16}.Debug|x86.Build.0 = Debug|Any CPU
+		{64A79E0C-C132-4CED-842F-5AB312C1CE16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64A79E0C-C132-4CED-842F-5AB312C1CE16}.Release|Any CPU.Build.0 = Release|Any CPU
+		{64A79E0C-C132-4CED-842F-5AB312C1CE16}.Release|x64.ActiveCfg = Release|Any CPU
+		{64A79E0C-C132-4CED-842F-5AB312C1CE16}.Release|x64.Build.0 = Release|Any CPU
+		{64A79E0C-C132-4CED-842F-5AB312C1CE16}.Release|x86.ActiveCfg = Release|Any CPU
+		{64A79E0C-C132-4CED-842F-5AB312C1CE16}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
